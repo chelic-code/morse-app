@@ -5,9 +5,9 @@
 #include <string>
 #include <vector>
 
-struct morse_letters {
+struct letters_morse {
 
-    std::map<char, std::string> sheet_of_letters;
-
-    morse_letters();
+    std::map<char, std::string> to_morse;
+    std::map<std::string, char> to_text;
+    letters_morse();
 };
