@@ -5,8 +5,8 @@ project(core_morse)
 add_executable(core_morse
 
 input_morse.hpp
-listmorse.cpp
-listmorse.hpp
+list_morse.cpp
+list_morse.hpp
 output/output_morse.cpp
 output/output_morse.hpp
 results.hpp
