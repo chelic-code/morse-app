@@ -2,7 +2,7 @@
 
 std::string input_morse::input_user_morse(const std::string& morse) {
     std::string result, current; 
-    for (char c : morse) {
+    for (unsigned char c : morse) {
         if (c == '.' || c == '-') {
             current += c;
         }

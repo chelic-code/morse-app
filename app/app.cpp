@@ -27,6 +27,9 @@ int main() {
         std::cout << "exit...." << std::endl;
         break;
     }
+    else {
+        std::cout << "error" << std::endl;
+    }
 }
     return 0;
 }

@@ -4,7 +4,7 @@
 
 std::string output_morse::output_morse_logics(const std::string& text_us) {
     std::string result;
-    for (char c : text_us) {
+    for (unsigned char c : text_us) {
         c = std::toupper(c);
         if (c == ' ') {
             result += "/ ";
