@@ -15,3 +15,4 @@ std::string output_morse::output_morse_logics(const std::string& text_us) {
     }
     return result;
 }
+output_morse out;

@@ -1,7 +1,6 @@
 #pragma once
 
 #include <map>
-#include <iostream>
 #include <string>
 #include <vector>
 
@@ -11,3 +10,5 @@ struct letters_morse {
     std::map<std::string, char> to_text;
     letters_morse();
 };
+
+extern letters_morse dict;

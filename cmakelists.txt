@@ -1,6 +1,10 @@
+﻿cmake_minimum_required(VERSION 3.25)
 
-cmake_minimum_required(VERSION 3.25)
+project(app)
 
-project(W)
-
-add_executable(W main.cpp)
+add_executable(app
+    app/app.cpp
+    core/list_morse.cpp
+    core/input_morse.cpp
+    core/output_morse.cpp
+)
